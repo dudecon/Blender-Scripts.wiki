@@ -1,0 +1,2 @@
+Welcome to the Blender-Scripts wiki!
+I have an [image gallery](http://peripheralarbor.com/gallery/v/CG+Art/scripts/) of some of the uses of these scripts, along with a few that are obsolete, and one that is packed in with Blender [(wall factory)](https://docs.blender.org/manual/en/2.93/addons/add_mesh/mesh_extra_objects.html).
